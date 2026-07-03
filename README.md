@@ -85,7 +85,7 @@ The application automatically selects the best-performing model after training.
 
 # Project Structure
 
-```
+```text
 employee-attrition-system
 │
 ├── backend
@@ -198,24 +198,3 @@ npm install
 
 npm run dev
 ```
-
----
-
-# Future Improvements
-
-- Email Notifications
-- Role-Based Access Control
-- Cloud Deployment
-- Real-time Monitoring
-- Explainable AI
-- Advanced HR Insights
-
----
-
-# Author
-
-**Sakshi Bilimagga**
-
-Bachelor of Engineering (Computer Science and Engineering)
-
-Maharaja Institute of Technology, Thandavapura
